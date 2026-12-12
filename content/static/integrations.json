@@ -231,7 +231,7 @@
    "name": "JTRack",
    "website": "",
    "github": "https://github.com/Biomarker-Development-at-INM7",
-   "docs": "https://jutrack-docs.readthedocs.io/en/latest/",
+   "docs": "",
    "info": "https://arxiv.org/abs/2101.10091",
    "logo": "jutrack.png",
    "description": "This remote wearable device monitoring platform uses DataLad to develop digital biomarkers for neurological and psychiatric diseases.",
@@ -302,7 +302,7 @@
    "website": "https://www.cneuromod.ca/",
    "github": "",
    "docs": "",
-   "info": "",
+   "info": "https://doi.org/10.64898/2026.12.02.770826",
    "logo": "cneuromod.svg",
    "description": "The Courtois NeuroMod project on neuronal modelling uses DataLad for data management and access.",
    "tags": [
@@ -388,7 +388,7 @@
    "name": "UK Biobank",
    "website": "https://www.ukbiobank.ac.uk/",
    "github": "https://github.com/datalad/datalad-ukbiobank",
-   "docs": "http://docs.datalad.org/projects/ukbiobank/en/latest",
+   "docs": "https://datalad-ukbiobank.readthedocs.io/",
    "info": "",
    "logo": "ukbiobank.png",
    "description": "The datalad-ukbiobank extension package represents UK Biobank data as extensible DataLad datasets.",
@@ -403,7 +403,7 @@
  {
   "name": "PRIMAP2",
   "website": "",
-  "github": "https://github.com/pik-primap/primap2",
+  "github": "https://github.com/primap-community/primap2",
   "docs": "https://primap2.readthedocs.io",
   "info": "",
   "logo": "",
@@ -430,7 +430,7 @@
 },
 {
  "name": "Gitea",
- "website": "https://gitea.io/en-us/",
+ "website": "https://about.gitea.com/",
  "github": "",
  "docs": "",
  "info": "",
@@ -514,6 +514,94 @@
     "open data"
   ]
  },
+  {
+    "name": "distribits",
+    "website": "https://www.distribits.live/",
+    "github": "",
+    "docs": "",
+    "info": "https://www.distribits.live/events/",
+    "logo": "",
+    "description": "The conference on technologies for distributed data management, organized by the people behind git-annex and DataLad. Recordings of all talks from 2024 and 2025 are available.",
+    "tags": [
+      "conference",
+      "community",
+      "git-annex",
+      "data management"
+    ]
+  },
+  {
+    "name": "annextube",
+    "website": "",
+    "github": "https://github.com/con/annextube",
+    "docs": "https://con.github.io/annextube/",
+    "info": "",
+    "logo": "",
+    "description": "annextube archives YouTube channels (videos, metadata, captions, and comments) into git-annex repositories and DataLad datasets, with a web interface for offline browsing.",
+    "tags": [
+      "git-annex",
+      "video",
+      "archival",
+      "data management"
+    ]
+  },
+  {
+    "name": "ReproTube",
+    "website": "https://datasets.datalad.org/repronim/ReproTube/DataLad/web/",
+    "github": "",
+    "docs": "",
+    "info": "https://datasets.datalad.org/?dir=/repronim/ReproTube/DataLad",
+    "logo": "repronim.png",
+    "description": "An annextube archive of the DataLad YouTube channel, including all distribits talks, kept as a DataLad dataset and browsable on the web.",
+    "tags": [
+      "video",
+      "archival",
+      "open data",
+      "data discovery"
+    ]
+  },
+  {
+    "name": "Lightcone",
+    "website": "",
+    "github": "https://github.com/LightconeResearch/lightcone-cli",
+    "docs": "",
+    "info": "",
+    "logo": "",
+    "description": "The Lightcone toolchain for AI-assisted computational science stores results in git-annex and records every analysis step in the datalad run format, with users in cosmology, particle physics, biophysics, and law.",
+    "tags": [
+      "astrophysics",
+      "reproducibility",
+      "provenance",
+      "pipelines"
+    ]
+  },
+  {
+    "name": "Mila datasets",
+    "website": "",
+    "github": "https://github.com/datasets-mila",
+    "docs": "",
+    "info": "",
+    "logo": "",
+    "description": "Mila, the Quebec AI institute, prepares and shares hundreds of machine learning research datasets as DataLad datasets.",
+    "tags": [
+      "machine learning",
+      "open data",
+      "data management"
+    ]
+  },
+  {
+    "name": "MeteoCloud ERA5",
+    "website": "https://atris.fz-juelich.de/MeteoCloud/ERA5",
+    "github": "",
+    "docs": "",
+    "info": "",
+    "logo": "",
+    "description": "MeteoCloud at Forschungszentrum Jülich keeps the ERA5 meteorological reanalysis as a hierarchy of DataLad datasets, one per year of data.",
+    "tags": [
+      "meteorology",
+      "climate",
+      "data management"
+    ]
+  },
  {
    "name": "Gautheron et al. 2021",
    "website": "",
@@ -582,7 +670,51 @@
         "cloud computing",
         "pipelines"
       ]
-     }
+     },
+  {
+    "name": "Knüpfer et al. 2025",
+    "website": "",
+    "github": "",
+    "docs": "https://doi.org/10.48550/arxiv.2505.06558",
+    "info": "",
+    "logo": "academic.svg",
+    "description": "Research Data Version Management and Machine-Actionable Reproducibility for HPC, arXiv. Introduces the datalad-slurm extension for Slurm batch jobs.",
+    "tags": [
+      "academic",
+      "extension",
+      "HPC",
+      "provenance"
+    ]
+  },
+  {
+    "name": "Férat et al. 2026",
+    "website": "",
+    "github": "",
+    "docs": "https://doi.org/10.5281/zenodo.24714035",
+    "info": "",
+    "logo": "academic.svg",
+    "description": "DataLad a tool to version-control your research data within institutional infrastructure, Zenodo. A pilot integration at the University of Geneva.",
+    "tags": [
+      "academic",
+      "data management",
+      "institutional"
+    ]
+  },
+  {
+    "name": "TrainTracks 2026",
+    "website": "",
+    "github": "",
+    "docs": "https://doi.org/10.1186/s12911-026-03553-7",
+    "info": "",
+    "logo": "academic.svg",
+    "description": "TrainTracks - federated learning for reproducible research on sensitive medical data, BMC Medical Informatics and Decision Making.",
+    "tags": [
+      "academic",
+      "medical",
+      "federated learning",
+      "metadata"
+    ]
+  }
 ]
 
 
