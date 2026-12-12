@@ -46,6 +46,7 @@ MENUITEMS = (
     ('about', '/#what-is-datalad'),
     ('install', '/#install'),
     ('use cases', '/#use-cases'),
+    ('distribits', '/#distribits'),
     ('learn more', '/#resources'),
     ('get support', '/#get-support'),
     ('cite', '/#cite'),
