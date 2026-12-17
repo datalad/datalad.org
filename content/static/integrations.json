@@ -521,7 +521,7 @@
     "docs": "",
     "info": "https://www.distribits.live/events/",
     "logo": "",
-    "description": "The conference on technologies for distributed data management, organized by the people behind git-annex and DataLad. Recordings of all talks from 2024 and 2025 are available.",
+    "description": "The conference on technologies for distributed data management, by the git-annex and DataLad communities. All talks are recorded.",
     "tags": [
       "conference",
       "community",
@@ -536,7 +536,7 @@
     "docs": "https://con.github.io/annextube/",
     "info": "",
     "logo": "",
-    "description": "annextube archives YouTube channels (videos, metadata, captions, and comments) into git-annex repositories and DataLad datasets, with a web interface for offline browsing.",
+    "description": "annextube archives YouTube channels with metadata, captions, and comments into git-annex repositories, with a web interface.",
     "tags": [
       "git-annex",
       "video",
@@ -545,7 +545,7 @@
     ]
   },
   {
-    "name": "ReproTube",
+    "name": "ReproTube: DataLad",
     "website": "https://datasets.datalad.org/repronim/ReproTube/DataLad/web/",
     "github": "",
     "docs": "",
@@ -566,9 +566,8 @@
     "docs": "",
     "info": "",
     "logo": "",
-    "description": "The Lightcone toolchain for AI-assisted computational science stores results in git-annex and records every analysis step in the datalad run format, with users in cosmology, particle physics, biophysics, and law.",
+    "description": "Lightcone, a toolchain for AI-assisted computational science, keeps results in git-annex and records analysis steps as datalad run records.",
     "tags": [
-      "astrophysics",
       "reproducibility",
       "provenance",
       "pipelines"
@@ -678,7 +677,7 @@
     "docs": "https://doi.org/10.48550/arxiv.2505.06558",
     "info": "",
     "logo": "academic.svg",
-    "description": "Research Data Version Management and Machine-Actionable Reproducibility for HPC, arXiv. Introduces the datalad-slurm extension for Slurm batch jobs.",
+    "description": "Data Version Management and Machine-Actionable Reproducibility for HPC, arXiv. Introduces the datalad-slurm extension.",
     "tags": [
       "academic",
       "extension",
@@ -701,7 +700,7 @@
     ]
   },
   {
-    "name": "TrainTracks 2026",
+    "name": "Elwes et al. 2026",
     "website": "",
     "github": "",
     "docs": "https://doi.org/10.1186/s12911-026-03553-7",
