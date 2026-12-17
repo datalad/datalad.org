@@ -6,9 +6,9 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
         with:
           submodules: true
           fetch-depth: 0
@@ -27,14 +27,14 @@ jobs:
           fi
           
       - name: Setup Python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.8'
+          python-version: '3.12'
 
       - name: Setup pelican
         shell: bash
         run: |
-          pip install wheel pyclean pelican beautifulsoup4
+          pip install wheel pyclean pelican beautifulsoup4 pytz
           git submodule update --init
 
       - name: Build
@@ -43,7 +43,7 @@ jobs:
           pelican --delete-output-directory --debug --fatal errors content -s publishconf.py
 
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           enable_jekyll: false
